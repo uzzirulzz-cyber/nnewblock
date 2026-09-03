@@ -1,0 +1,6 @@
+{
+  "name": "BLOCKEXCHANGE — Crypto Trading",
+  "description": "Enterprise-grade crypto exchange and digital asset trading platform featuring separate customer platform and secure admin control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

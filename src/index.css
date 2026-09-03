@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-root: #060814;
+    --bg-surface-1: #0A0E24;
+    --bg-surface-2: #0E1432;
+    --bg-surface-3: #121A40;
+    --border-subtle: #19234D;
+    --border-glow: #0075FF;
+    --neon-blue: #0075FF;
+    --neon-purple: #8A2BE2;
+    --neon-cyan: #00E5FF;
+    --neon-green: #00FF88;
+    --neon-red: #FF4D4D;
+    --neon-amber: #F3BA2F;
+  }
+
+  body {
+    background-color: #060814;
+    color: #F1F5F9;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Deep Root Glassmorphism & Neon Shadows */
+.deep-root-bg {
+  background: radial-gradient(circle at 50% 0%, #0F173D 0%, #060814 60%, #04050D 100%);
+}
+
+.fintech-card {
+  background: #0C1026;
+  border: 1px solid #161F42;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
+}
+
+.fintech-card:hover {
+  border-color: rgba(0, 117, 255, 0.35);
+}
+
+.fintech-card-glow {
+  background: linear-gradient(135deg, #0E1538 0%, #090D22 100%);
+  border: 1px solid #1A244E;
+  box-shadow: 0 8px 32px rgba(0, 117, 255, 0.08);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(0, 117, 255, 0.4);
+}
+
+.glow-purple {
+  box-shadow: 0 0 22px rgba(138, 43, 226, 0.45);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.35);
+}
+
+.glow-green {
+  box-shadow: 0 0 16px rgba(0, 255, 136, 0.35);
+}
+
+/* Floating Dock Glow */
+.floating-dock {
+  background: rgba(10, 14, 34, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 117, 255, 0.2);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6), 0 0 20px rgba(0, 117, 255, 0.15);
+}
+
+/* Custom Scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(6, 8, 20, 0.6);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #19234D;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #0075FF;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Pulse animation for live data */
+@keyframes neonPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.live-pulse {
+  animation: neonPulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Dynamic grid background */
+.cyber-grid {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 117, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 117, 255, 0.03) 1px, transparent 1px);
+}
